@@ -1,0 +1,11 @@
+{
+  "name": "ocr-worker",
+  "version": "1.0.0",
+  "description": "OCR Worker for SwissBiz Pro",
+  "main": "src/worker.js",
+  "scripts": { "start": "node src/worker.js" },
+  "dependencies": {
+    "amqplib": "^0.10.3", "mongoose": "^7.0.0", "tesseract.js": "^4.1.1",
+    "axios": "^1.4.0", "sharp": "^0.32.0", "winston": "^3.8.2"
+  }
+}
